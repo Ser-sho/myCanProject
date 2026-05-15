@@ -1,0 +1,102 @@
+.contact-page {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.contact-page::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for Chrome, Safari, and Edge */
+}
+.intro-section {
+  padding: 15px;
+  text-align: center;
+}
+
+.intro-section h1 {
+  font-size: 2.5em;
+  margin-bottom: 5px;
+}
+
+.intro-section p {
+  font-size: 1.2em;
+  color: #fff;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* Info Section Styles */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  padding: 25px;
+  max-height: 45vh;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  scrollbar-width: none; /* Hide scrollbar for Firefox */
+  -ms-overflow-style: none; /* Hide scrollbar for Internet Explorer */
+}
+
+
+
+.info-column {
+  padding: 15px;
+  background-color: #7c405c;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  overflow: hidden; /* Hide overflowing content */
+}
+
+.info-column h2 {
+  font-size: 1.5em;
+}
+
+.info-column p {
+  font-size: 1em;
+  color: #fff;
+}
+
+.info-column:hover {
+  transform: scale(1.05);
+  background-color: #5e0f34d3;
+  cursor: pointer;
+}
+
+.info-column:hover p {
+  display: block;
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 2%;
+}
+
+.footer-content {
+  margin-bottom: 20px;
+}
+
+.footer-content p {
+  margin: 5px 0;
+}
+
+.footer p {
+  font-size: 0.9em;
+}
+
+
+
+
+
+
+
+
+

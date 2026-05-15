@@ -1,0 +1,453 @@
+/* Global Styles */
+body {
+  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;  /* Ensures the page can still scroll */
+  -ms-overflow-style: none;  /* Hide scrollbar in IE 10+ */
+  scrollbar-width: none;  /* Hide scrollbar in Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari, and Edge */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding-bottom: 50px; /* Extra padding for bottom content */
+}
+
+
+/* Title */
+.title {
+  font-size: 2rem;
+  color: #fff;
+  margin: 20px 0;
+}
+
+/* Overview Paragraph */
+.overview {
+  font-size: 1.1rem;
+  color: #fff;
+  line-height: 1.5;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* Options Section */
+.options {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.option {
+  cursor: pointer;
+  transition: transform 0.3s;
+  padding: 5px;
+  text-align: center;
+}
+
+.option:hover {
+  transform: scale(1.05); /* Hover zoom effect */
+}
+
+.option img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.option span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Image Gallery */
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.image-container {
+  position: relative;
+  width: 100px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.blurred {
+  width: 100%;
+  height: auto;
+  filter: blur(8px); /* Default blur effect */
+  transition: filter 0.3s;
+}
+
+.image-container:hover .blurred {
+  filter: blur(0); /* Remove blur on hover */
+}
+
+.image-container span {
+  display: block;
+  font-size: 0.9rem;
+  color: #fff;
+  margin-top: 5px;
+}
+
+/* Warning Overlay */
+.warning-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.warning {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 300px;
+}
+
+.warning p {
+  margin-bottom: 10px;
+  color: #5e0f34d3;
+}
+
+.warning button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #5e0f34d3;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.warning button:hover {
+  background-color: #333;
+}
+
+/* Input Box
+.input-box {
+  display: block;
+  width: 80%;
+  margin: 30px auto;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+*/
+
+
+
+.form-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+
+
+input{
+  flex: 1;
+  padding: 20px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #ececec;
+  
+}
+
+button {
+  background-color: #605e68;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+
+  img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+
+.image-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.preview-wrapper {
+  position: relative;
+}
+
+.preview-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.cancel-icon {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  cursor: pointer;
+  color: #ff4d4f;
+  font-size: 14px;
+}
+
+
+.panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  max-width: 500px;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.panel h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #ff4d4f;
+  padding: 5px;
+}
+
+.info-section {
+  margin-top: 10px;
+}
+
+.info-section h4 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+  color: #5e0f34d3;
+}
+
+.info-section p {
+  font-size: 1rem;
+  color: #555;
+}
+.newPanel {
+  position: absolute;
+  top: -160px; /* Adjust to control distance above input */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  width: 80%;
+  max-width: 320px;
+  padding: 15px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.newPanel h3 {
+  font-size: 1rem;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  font-weight: bold; /* Make the heading bold */
+  color: #5e0f34d3; /* Set the heading color */
+}
+
+.newPanel .close-btn {
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #ff4d4f;
+}
+
+.newPanel-content {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #5e0f34d3; /* Set the text color */
+  font-weight: bold; /* Make the panel text bold */
+  line-height: 1.5;
+}
+
+.popup-message {
+  position: absolute;
+  top: -40px; /* Adjust as needed */
+  left: 50%;
+  transform: translateX(-50%); /* Center horizontally */
+  max-width: 200px; /* Set a maximum width */
+  background-color: #ffebcc;
+  padding: 5px 10px; /* Reduced padding */
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 0.85em;
+  color: #333;
+  font-weight: 500;
+  z-index: 1;
+  text-align: center;
+}
+
+
+/* CSS for Message Icon */
+.message-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #5e0f34d3;
+  border-radius: 50%;
+  padding: 15px;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.message-icon img {
+  width: 30px;
+  height: 30px;
+}
+
+.message-icon:hover {
+  background-color: #5e0f34d3;
+  box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* Popup Form Styling */
+.message-form-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  z-index: 9999;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popup-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+.message-form label {
+  display: block;
+  margin: 10px 0;
+}
+
+.message-form input,
+.message-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.message-form textarea {
+  height: 150px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #5e0f34d3;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #5e0f34d3;
+}
+
+.submit-btn:focus {
+  outline: none;
+}
+
+/* Prevent scrolling of the background when the popup is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+label {
+  color: #5e0f34d3;
+  font-weight: bold;
+  font-size: 14px; /* Adjust font size as needed */
+  margin-bottom: 8px;
+  display: block; /* Ensure labels are displayed above input fields */
+  transition: color 0.3s ease;
+}
+
+label:hover {
+  color: #8f1b4c; /* A subtle hover effect if you want */
+}
+
+/* Responsive Design */

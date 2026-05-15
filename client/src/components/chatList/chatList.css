@@ -1,0 +1,121 @@
+.chatList {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto; 
+
+  .chatList::-webkit-scrollbar {
+    display: none;
+  }
+  
+  hr {
+    border: none;
+    height: 2px;
+    background-color: #ddd;
+    opacity: 0.1;
+    border-radius: 5px;
+    margin: 20px 0px;
+  }
+
+  .title {
+    font-weight: 600;
+    font-size: 10px;
+    margin-bottom: 10px;
+  }
+
+   
+  .list {
+    display: flex;
+    flex-direction: column;
+    overflow: scroll;
+
+  }
+
+  .chat-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    transition: background-color 0.3s;
+  }
+  
+  
+  
+  .chat-link {
+    flex-grow: 1; /* Allow link to take available space */
+    text-decoration: none;
+    color: inherit; /* Use inherited color */
+  }
+  
+  .options-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-left: 8px;
+    visibility: hidden; /* Hide by default */
+  }
+  
+  /* Show options button on hover */
+  .chat-item:hover .options-button {
+    visibility: visible;
+  }
+  
+  .menu {
+    position: absolute;
+    top: -35px; /* Position above the chat title */
+    right: 0;
+    background-color: #5e0f34d3;
+    border: 1px solid #5e0f34d3;
+    padding: 5px;
+    z-index: 1; /* Ensure it appears on top */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .menu button {
+    cursor: pointer;
+  }
+
+
+  .list::-webkit-scrollbar {
+    display: none; /* Hide scrollbars */
+  }
+
+  a {
+    padding: 10px;
+    border-radius: 10px;
+
+    &:hover {
+      background-color: #5e0f34d3;
+    }
+  }
+
+  .upgrade {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+
+    img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .texts {
+      display: flex;
+      flex-direction: column;
+
+      span {
+        &:first-child {
+          font-weight: 600;
+        }
+
+        &:last-child {
+          color: #888;
+        }
+      }
+    }
+  }
+}
